@@ -19,10 +19,9 @@ rag-from-scratch/
 ├── data/                  # Source documents (e.g., PDFs, TXT files) | place your documents here 
 ├── chroma_db/             # Persisted ChromaDB vector store (gitignored)
 ├── src/
-│   ├── loader.py          # Document parsing and text extraction
-│   ├── splitter.py        # Recursive text splitting logic
-│   ├── embeddings.py      # Embedding model wrapper
-│   ├── retriever.py       # ChromaDB collection setup, upsert, and query
+│   ├── read and chunk.py          # Document parsing (text extraction ) and chunking (splitting into smaller pieces )
+│   ├── embedding and storage.py       # ChromaDB collection setup, upsert, and query
+│   ├── DenseRetrieval.py      # dense retriever setup
 │   └── generator.py       # Prompt construction and LLM inference
 ├── pipeline.py            # End-to-end ingestion and query runner
 ├── requirements.txt       # Python dependencies
